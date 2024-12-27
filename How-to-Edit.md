@@ -1,0 +1,1 @@
+Open openeditor.bat, and press file. Open an X file, and boom! Or, go ahead and type on the blank page, and boom! New X without the need to convert! Or, you could just open an x and save as TXT.
