@@ -1,0 +1,1 @@
+Just drag and drop a txt onto convert.bat, and your computer will do the rest!
